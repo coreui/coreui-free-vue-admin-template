@@ -568,7 +568,7 @@ import VueImg from '@/assets/images/vue.jpg'
                   { color: 'light' },
                   { color: 'dark', textColor: 'white' },
                 ]"
-                :key="item"
+                :key="item.color"
               >
                 <CCol :lg="4">
                   <CCard
@@ -612,7 +612,7 @@ import VueImg from '@/assets/images/vue.jpg'
                 { color: 'light' },
                 { color: 'dark' },
               ]"
-              :key="item"
+              :key="item.color"
             >
               <CCard
                 :text-color="item.textColor"
